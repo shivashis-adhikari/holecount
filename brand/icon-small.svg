@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#2b2b2b"/>
+  <path fill="#ededed" d="M10.500 4 H26 Q28.500 4 28.500 6.500 V20 Q28.500 22.500 26 22.500 H15 L8.500 28.500 V22.500 H6 Q3.500 22.500 3.500 20 V11 Z"/>
+  <path fill="#2b2b2b" d="M8 14 h4 v5 h-4 Z M14 7.500 h4 v11.500 h-4 Z M20 11 h4 v8 h-4 Z"/>
+</svg>

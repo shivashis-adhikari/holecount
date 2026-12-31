@@ -1,0 +1,321 @@
+﻿ID,Ward,Gender,Age,Minutes on foot to the health post,Did you go to the health post in the last 12 months?,How satisfied are you with the health post?,The health post: It has the medicine I need,The health post: It is open when I need it,The health post: Staff treat me with respect,What kept you from going? Too far to walk,What kept you from going? No medicine,What kept you from going? Staff not there,What kept you from going? Staff are rude,What kept you from going? Costs a day's pay,What kept you from going? Nothing kept me,What should change first?
+1,Ward 1,Woman,39,5,Yes,Very satisfied,Neither,Strongly agree,Strongly agree,No,No,No,No,Yes,No,"बूढाबूढीलाई रातमा पनि एक जना कर्मचारी बसोस्। बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। धेरै पटक भनिसक्यौं"
+2,Ward 2,Woman,31,20,Yes,Satisfied,Neither,Neither,Agree,No,No,Yes,No,No,No,केही छैन
+3,Ward 4,Man,39,145,No,Very dissatisfied,Strongly disagree,Strongly disagree,Disagree,Yes,No,No,No,No,No,गर्भवती महिलालाई रातमा पनि एक जना कर्मचारी बसोस्। नगरपालिकाले सोचिदिनुपर्‍यो
+4,Ward 2,Woman,53,65,Yes,Satisfied,Agree,Neither,Neither,No,No,No,Yes,No,No,औषधि बिना जानुको के अर्थ। त्यही हो मुख्य कुरा
+5,Ward 1,Woman,54,10,Yes,Neither,Neither,Neither,Strongly agree,No,Yes,No,No,Yes,No,
+6,Ward 3,Man,38,75,Yes,Neither,Neither,Agree,Agree,No,No,No,No,No,Yes,खोलामा पुल चाहियो। धेरै पटक भनिसक्यौं
+7,Ward 1,Woman,78,10,Yes,Very satisfied,Disagree,Agree,Agree,No,Yes,Yes,No,No,No,बच्चा बिरामी हुँदा डाक्टर भए हुन्थ्यो। नगरपालिकाले सोचिदिनुपर्‍यो
+8,Ward 1,Woman,59,45,No,Satisfied,Disagree,Agree,Agree,No,No,No,Yes,Yes,No,"बूढाबूढीलाई धेरै टाढा छ, हिँडेर जान सकिँदैन। यो वर्ष झन् गाह्रो भयो"
+9,Ward 3,Man,72,55,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,No,Yes,No,No,No,No,गर्भवती महिलालाई माथिल्लो टोलमा गाडी जाने बाटो। त्यही हो मुख्य कुरा
+10,Ward 1,Man,65,25,Yes,Dissatisfied,Neither,Disagree,Disagree,No,No,No,No,No,Yes,रातमा पनि एक जना कर्मचारी बसोस्। औषधि सधैं हुनुपर्छ
+11,Ward 3,Man,64,65,Yes,Neither,Neither,Neither,Agree,Yes,Yes,Yes,No,No,No,वर्षाको बेला बाटो बनाइदिनुपर्‍यो। अरू त ठीकै छ
+12,Ward 1,Woman,37,35,Yes,Dissatisfied,Agree,Neither,Agree,No,Yes,Yes,No,No,No,गरिबलाई हेप्न भएन। नगरपालिकाले सोचिदिनुपर्‍यो
+13,Ward 1,Woman,26,60,Yes,Satisfied,Disagree,Disagree,Agree,Yes,Yes,No,No,No,No,गर्भवती महिलालाई बर्खामा पनि औषधि पुगोस्। छिमेकीले पनि यही भन्छन्
+14,Ward 4,Woman,21,110,No,Neither,Disagree,Disagree,Agree,No,Yes,No,Yes,Yes,No,"राति बिरामी पर्दा औषधि पाइँदैन, बजारबाट किन्नुपर्छ। खाली पद भर्नुपर्छ"
+15,Ward 1,Man,22,55,Yes,Neither,Disagree,Neither,Neither,No,Yes,No,No,Yes,No,गर्भवती महिलालाई खोलामा पुल चाहियो। अरू त ठीकै छ
+16,Ward 1,Woman,29,5,Yes,Satisfied,Disagree,Neither,Strongly agree,No,No,No,No,No,Yes,कर्मचारी समयमा आउनुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो
+17,Ward 4,Woman,56,120,Yes,Satisfied,Neither,Neither,Agree,No,No,No,Yes,Yes,No,"बच्चा बिरामी हुँदा महिला नर्स चाहियो। औषधि पाइँदैन, बजारबाट किन्नुपर्छ। धेरै पटक भनिसक्यौं"
+18,Ward 2,Woman,61,45,No,Neither,Disagree,Neither,Agree,No,No,No,No,No,Yes,"वर्षाको बेला औषधि पाइँदैन, बजारबाट किन्नुपर्छ। यो वर्ष झन् गाह्रो भयो"
+19,Ward 3,Woman,42,55,No,Dissatisfied,Neither,Neither,Neither,Yes,No,No,No,Yes,No,केही छैन
+20,Ward 2,Man,33,45,Yes,Neither,Strongly disagree,Agree,Neither,No,No,No,No,Yes,No,जाडोमा राम्रोसँग बोल्नुपर्छ। त्यही हो मुख्य कुरा
+21,Ward 2,Man,47,40,Yes,Very satisfied,Agree,Neither,Strongly agree,No,Yes,No,Yes,No,No,थाहा छैन
+22,Ward 2,Man,41,35,Yes,Very satisfied,Agree,Agree,Strongly agree,No,No,No,Yes,No,No,"राति बिरामी पर्दा औषधि पाइँदैन, बजारबाट किन्नुपर्छ। गाह्रो छ"
+23,Ward 3,Woman,35,65,Yes,Very satisfied,Agree,Agree,Agree,No,Yes,No,No,No,No,
+24,Ward 4,Woman,34,150,No,Satisfied,Strongly disagree,Disagree,Neither,Yes,Yes,No,No,No,No,माथिल्लो टोलमा गाडी जाने बाटो। त्यही हो मुख्य कुरा
+25,Ward 2,Man,69,45,Yes,Very satisfied,Neither,Agree,Strongly agree,No,No,No,No,Yes,No,मेरो घरबाट निःशुल्क औषधि सबै पाउनुपर्‍यो। महिला नर्स चाहियो। नगरपालिकाले सोचिदिनुपर्‍यो
+26,Ward 3,Man,19,60,Yes,Neither,Disagree,Agree,Disagree,No,No,Yes,No,No,No,बूढाबूढीलाई बाटो बनाइदिनुपर्‍यो। नगरपालिकाले सोचिदिनुपर्‍यो
+27,Ward 2,Man,61,40,Yes,Dissatisfied,Strongly disagree,Neither,Disagree,No,Yes,No,Yes,No,No,राति बिरामी पर्दा माथिल्लो टोलमा गाडी जाने बाटो। त्यही हो मुख्य कुरा
+28,Ward 1,Woman,76,10,Yes,Very satisfied,Strongly agree,Strongly agree,Strongly agree,No,No,No,Yes,No,No,गरिब परिवारलाई रातमा पनि एक जना कर्मचारी बसोस्। छिमेकीले पनि यही भन्छन्
+29,Ward 4,Man,30,165,No,Dissatisfied,Strongly disagree,Strongly disagree,Disagree,Yes,No,No,No,No,No,खोलामा पुल चाहियो। माथिल्लो टोलमा गाडी जाने बाटो। धेरै पटक भनिसक्यौं
+30,Ward 1,Man,68,50,Yes,Very satisfied,Neither,Strongly agree,Strongly agree,Yes,Yes,No,No,No,No,राति बिरामी पर्दा गरिबलाई हेप्न भएन। गाह्रो छ
+31,Ward 3,Woman,50,90,Yes,Dissatisfied,Disagree,Disagree,Neither,Yes,Yes,No,No,No,No,वर्षाको बेला बाटो बनाइदिनुपर्‍यो। रातमा पनि एक जना कर्मचारी बसोस्। धेरै पटक भनिसक्यौं
+32,Ward 4,Man,47,140,Yes,Dissatisfied,Neither,Disagree,Neither,No,Yes,No,Yes,No,No,केही छैन
+33,Ward 4,Woman,68,160,Yes,Satisfied,Disagree,Disagree,Neither,Yes,No,No,Yes,No,No,"खेतीको बेला औषधि सधैं हुनुपर्छ। औषधि पाइँदैन, बजारबाट किन्नुपर्छ। अरू त ठीकै छ"
+34,Ward 2,Man,59,70,No,Neither,Strongly disagree,Disagree,Disagree,Yes,Yes,No,No,Yes,No,
+35,Ward 1,Man,76,45,No,Neither,Strongly disagree,Agree,Neither,No,No,No,No,No,Yes,निःशुल्क औषधि सबै पाउनुपर्‍यो। छिमेकीले पनि यही भन्छन्
+36,Ward 4,Woman,48,155,No,Dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,No,Yes,Yes,No,No,मेरो घरबाट औषधि सधैं हुनुपर्छ। रातमा पनि एक जना कर्मचारी बसोस्
+37,Ward 2,Woman,42,30,No,Dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,Yes,Yes,No,No,No,"खेतीको बेला धेरै टाढा छ, हिँडेर जान सकिँदैन। धेरै पटक भनिसक्यौं"
+38,Ward 2,Woman,74,40,Yes,Neither,Agree,Agree,Agree,Yes,No,Yes,No,No,No,"औषधि पाइँदैन, बजारबाट किन्नुपर्छ। अरू त ठीकै छ"
+39,Ward 1,Man,42,25,No,Neither,Neither,Neither,Agree,No,Yes,No,No,No,No,गरिब परिवारलाई औषधि बिना जानुको के अर्थ। कर्मचारी समयमा आउनुपर्छ। गाह्रो छ
+40,Ward 3,Woman,60,50,Yes,Very dissatisfied,Strongly disagree,Disagree,Neither,No,No,No,Yes,Yes,No,"जाडोमा धेरै टाढा छ, हिँडेर जान सकिँदैन। नगरपालिकाले सोचिदिनुपर्‍यो"
+41,Ward 1,Woman,28,40,Yes,Satisfied,Strongly disagree,Strongly disagree,Neither,No,No,No,Yes,No,No,"वर्षाको बेला बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। अरू त ठीकै छ"
+42,Ward 1,Man,60,25,No,Neither,Strongly disagree,Neither,Disagree,No,No,No,No,No,Yes,जाडोमा औषधि बिना जानुको के अर्थ। खाली पद भर्नुपर्छ। त्यही हो मुख्य कुरा
+43,Ward 2,Woman,57,35,Yes,Satisfied,Neither,Neither,Agree,No,No,No,No,No,Yes,खाली पद भर्नुपर्छ। त्यही हो मुख्य कुरा
+44,Ward 2,Woman,42,30,Yes,Very dissatisfied,Strongly disagree,Disagree,Strongly disagree,No,No,No,Yes,Yes,No,कर्मचारी समयमा आउनुपर्छ। कर्मचारी समयमा आउनुपर्छ
+45,Ward 2,Man,33,45,Yes,Satisfied,Disagree,Agree,Neither,No,No,No,No,No,Yes,"जाडोमा धेरै टाढा छ, हिँडेर जान सकिँदैन। छिमेकीले पनि यही भन्छन्"
+46,Ward 4,Woman,67,160,Yes,Dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,Yes,No,No,No,No,खेतीको बेला निःशुल्क औषधि सबै पाउनुपर्‍यो। कर्मचारी समयमा आउनुपर्छ। अरू त ठीकै छ
+47,Ward 2,Woman,48,35,Yes,Neither,Disagree,Neither,Strongly agree,No,Yes,No,No,No,No,महिला नर्स चाहियो। नगरपालिकाले सोचिदिनुपर्‍यो
+48,Ward 1,Man,59,15,Yes,Neither,Strongly disagree,Agree,Strongly agree,No,Yes,No,No,Yes,No,"बच्चा बिरामी हुँदा धेरै टाढा छ, हिँडेर जान सकिँदैन। गाह्रो छ"
+49,Ward 4,Woman,20,160,Yes,Dissatisfied,Strongly disagree,Strongly disagree,Agree,No,Yes,No,Yes,No,No,केही छैन
+50,Ward 1,Woman,76,5,Yes,Neither,Neither,Neither,Neither,No,No,No,Yes,Yes,No,गर्भवती महिलालाई खाली पद भर्नुपर्छ
+51,Ward 3,Woman,70,60,No,Dissatisfied,Strongly disagree,Neither,Neither,No,No,Yes,No,No,No,औषधि सधैं हुनुपर्छ। यो वर्ष झन् गाह्रो भयो
+52,Ward 2,Woman,65,45,No,Dissatisfied,Strongly disagree,Neither,Agree,No,No,No,No,Yes,No,हाम्रो टोलका औषधि सधैं हुनुपर्छ। छिमेकीले पनि यही भन्छन्
+53,Ward 1,Man,27,40,Yes,Very satisfied,Agree,Disagree,Neither,Yes,No,No,No,No,No,
+54,Ward 4,Man,65,145,No,Very dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,Yes,No,No,Yes,No,मेरो घरबाट बिरामीको कुरा सुनिदिनुपर्‍यो
+55,Ward 4,Man,61,155,No,Very dissatisfied,Strongly disagree,Neither,Neither,Yes,Yes,Yes,No,Yes,No,खेतीको बेला खोलामा पुल चाहियो। गाह्रो छ
+56,Ward 3,Woman,60,55,Yes,Neither,Strongly disagree,Disagree,Disagree,Yes,Yes,No,No,No,No,मेरो घरबाट निःशुल्क औषधि सबै पाउनुपर्‍यो। नगरपालिकाले सोचिदिनुपर्‍यो
+57,Ward 1,Woman,28,5,Yes,Very satisfied,Agree,Strongly agree,Strongly agree,No,Yes,No,No,No,No,"खाली पद भर्नुपर्छ। धेरै टाढा छ, हिँडेर जान सकिँदैन। नगरपालिकाले सोचिदिनुपर्‍यो"
+58,Ward 3,Woman,67,60,Yes,Neither,Neither,Neither,Agree,No,Yes,No,No,Yes,No,बूढाबूढीलाई औषधि सधैं हुनुपर्छ। गाह्रो छ
+59,Ward 3,Woman,61,90,Yes,Neither,Strongly disagree,Neither,Strongly agree,Yes,No,No,No,Yes,No,खाली पद भर्नुपर्छ। यो वर्ष झन् गाह्रो भयो
+60,Ward 2,Woman,56,50,Yes,Very satisfied,Neither,Strongly disagree,Agree,No,No,No,No,No,Yes,थाहा छैन
+61,Ward 2,Man,23,15,Yes,Neither,Strongly disagree,Neither,Agree,No,Yes,No,Yes,Yes,No,गरिब परिवारलाई कर्मचारी समयमा आउनुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो
+62,Ward 2,Woman,78,25,Yes,Satisfied,Neither,Neither,Neither,No,Yes,No,Yes,Yes,No,"जाडोमा बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। निःशुल्क औषधि सबै पाउनुपर्‍यो। त्यही हो मुख्य कुरा"
+63,Ward 4,Man,22,165,Yes,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,No,Yes,No,No,No,माथिल्लो टोलमा गाडी जाने बाटो। माथिल्लो टोलमा गाडी जाने बाटो
+64,Ward 1,Woman,29,10,Yes,Very satisfied,Neither,Neither,Agree,No,Yes,Yes,No,No,No,निःशुल्क औषधि सबै पाउनुपर्‍यो। त्यही हो मुख्य कुरा
+65,Ward 1,Man,38,35,Yes,Neither,Strongly disagree,Neither,Disagree,No,No,No,No,No,Yes,बूढाबूढीलाई बर्खामा पनि औषधि पुगोस्। छिमेकीले पनि यही भन्छन्
+66,Ward 3,Woman,59,70,Yes,Dissatisfied,Strongly disagree,Disagree,Disagree,Yes,No,No,Yes,No,No,महिला नर्स चाहियो। धेरै पटक भनिसक्यौं
+67,Ward 4,Man,64,170,No,Very dissatisfied,Strongly disagree,Disagree,Disagree,Yes,No,Yes,No,No,No,"औषधि पाइँदैन, बजारबाट किन्नुपर्छ। कर्मचारी समयमा आउनुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो"
+68,Ward 3,Woman,35,85,Yes,Very satisfied,Agree,Strongly agree,Strongly agree,No,Yes,No,No,No,No,राम्रोसँग बोल्नुपर्छ। अरू त ठीकै छ
+69,Ward 4,Man,40,165,No,Dissatisfied,Disagree,Neither,Neither,No,No,No,No,Yes,No,
+70,Ward 3,Man,33,75,Yes,Satisfied,Disagree,Neither,Agree,No,No,Yes,No,No,No,"मेरो घरबाट धेरै टाढा छ, हिँडेर जान सकिँदैन। औषधि बिना जानुको के अर्थ। धेरै पटक भनिसक्यौं"
+71,Ward 4,Man,41,165,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,No,Yes,No,No,No,थाहा छैन
+72,Ward 3,Woman,27,65,No,Neither,Strongly disagree,Neither,Strongly agree,No,No,Yes,No,No,No,
+73,Ward 4,Woman,70,165,Yes,Neither,Disagree,Strongly disagree,Disagree,Yes,No,No,Yes,No,No,बच्चा बिरामी हुँदा बर्खामा पनि औषधि पुगोस्। अरू त ठीकै छ
+74,Ward 2,Woman,52,35,No,Neither,Strongly disagree,Neither,Neither,No,No,Yes,No,No,No,"हाम्रो टोलका धेरै टाढा छ, हिँडेर जान सकिँदैन। गाह्रो छ"
+75,Ward 3,Man,29,40,Yes,Satisfied,Strongly disagree,Neither,Agree,No,Yes,No,Yes,No,No,औषधि बिना जानुको के अर्थ। धेरै पटक भनिसक्यौं
+76,Ward 2,Woman,48,60,Yes,Satisfied,Strongly agree,Agree,Agree,No,No,No,No,No,Yes,खोलामा पुल चाहियो। त्यही हो मुख्य कुरा
+77,Ward 1,Woman,37,35,Yes,Satisfied,Disagree,Disagree,Agree,No,No,No,No,No,Yes,"मेरो घरबाट बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। धेरै टाढा छ, हिँडेर जान सकिँदैन। छिमेकीले पनि यही भन्छन्"
+78,Ward 4,Woman,76,170,Yes,Dissatisfied,Strongly disagree,Strongly disagree,Neither,Yes,No,No,No,No,No,रातमा पनि एक जना कर्मचारी बसोस्। बर्खामा पनि औषधि पुगोस्। यो वर्ष झन् गाह्रो भयो
+79,Ward 4,Man,49,130,No,Neither,Strongly disagree,Disagree,Neither,Yes,Yes,No,No,No,No,जाडोमा औषधि सधैं हुनुपर्छ। यो वर्ष झन् गाह्रो भयो
+80,Ward 1,Man,42,5,Yes,Satisfied,Agree,Strongly agree,Strongly agree,No,No,No,No,Yes,No,बर्खामा पनि औषधि पुगोस्
+81,Ward 4,Man,62,120,Yes,Satisfied,Strongly disagree,Disagree,Disagree,Yes,No,Yes,No,No,No,"बूढाबूढीलाई औषधि पाइँदैन, बजारबाट किन्नुपर्छ"
+82,Ward 2,Woman,58,40,Yes,Dissatisfied,Strongly agree,Strongly agree,Strongly agree,Yes,Yes,No,Yes,No,No,गरिब परिवारलाई औषधि सधैं हुनुपर्छ। औषधि सधैं हुनुपर्छ
+83,Ward 2,Man,57,65,Yes,Satisfied,Neither,Neither,Agree,No,Yes,Yes,No,No,No,बाटो बनाइदिनुपर्‍यो। औषधि सधैं हुनुपर्छ। त्यही हो मुख्य कुरा
+84,Ward 3,Woman,41,50,Yes,Neither,Neither,Neither,Strongly agree,No,Yes,No,Yes,No,No,जाडोमा खाली पद भर्नुपर्छ। डाक्टर भए हुन्थ्यो। त्यही हो मुख्य कुरा
+85,Ward 4,Woman,71,175,No,Neither,Strongly disagree,Disagree,Disagree,Yes,Yes,Yes,No,Yes,No,"जाडोमा बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो"
+86,Ward 1,Woman,67,40,Yes,Very satisfied,Agree,Strongly agree,Strongly agree,No,No,No,No,No,Yes,खाली पद भर्नुपर्छ। अरू त ठीकै छ
+87,Ward 1,Woman,65,30,Yes,Dissatisfied,Strongly disagree,Disagree,Neither,No,Yes,Yes,No,Yes,No,गर्भवती महिलालाई डाक्टर भए हुन्थ्यो। छिमेकीले पनि यही भन्छन्
+88,Ward 3,Man,74,65,Yes,Satisfied,Disagree,Agree,Disagree,Yes,No,No,No,No,No,थाहा छैन
+89,Ward 2,Woman,23,40,Yes,Very satisfied,Strongly agree,Strongly agree,Strongly agree,No,Yes,Yes,No,Yes,No,केही छैन
+90,Ward 4,Man,79,155,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,Yes,Yes,No,Yes,No,"बूढाबूढीलाई औषधि बिना जानुको के अर्थ। धेरै टाढा छ, हिँडेर जान सकिँदैन। धेरै पटक भनिसक्यौं"
+91,Ward 2,Woman,48,20,Yes,Very satisfied,Neither,Agree,Strongly agree,No,No,Yes,No,No,No,बूढाबूढीलाई निःशुल्क औषधि सबै पाउनुपर्‍यो। यो वर्ष झन् गाह्रो भयो
+92,Ward 2,Woman,36,55,No,Neither,Strongly disagree,Disagree,Disagree,No,Yes,No,No,Yes,No,"राति बिरामी पर्दा बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। यो वर्ष झन् गाह्रो भयो"
+93,Ward 4,Man,18,160,Yes,Neither,Disagree,Neither,Neither,No,Yes,Yes,No,No,No,हाम्रो टोलका औषधि सधैं हुनुपर्छ। गाह्रो छ
+94,Ward 4,Man,38,150,Yes,Neither,Strongly disagree,Disagree,Agree,No,No,No,No,No,Yes,खोलामा पुल चाहियो। गाह्रो छ
+95,Ward 3,Man,58,60,Yes,Neither,Strongly disagree,Strongly disagree,Neither,No,No,No,No,No,Yes,केही छैन
+96,Ward 1,Man,50,25,Yes,Neither,Disagree,Agree,Agree,No,No,No,No,No,Yes,राति बिरामी पर्दा निःशुल्क औषधि सबै पाउनुपर्‍यो। नगरपालिकाले सोचिदिनुपर्‍यो
+97,Ward 2,Man,69,50,No,Neither,Strongly disagree,Disagree,Neither,Yes,No,No,No,No,No,गरिब परिवारलाई कर्मचारी समयमा आउनुपर्छ। कर्मचारी समयमा आउनुपर्छ। त्यही हो मुख्य कुरा
+98,Ward 4,Woman,70,140,No,Very dissatisfied,Strongly disagree,Strongly disagree,Neither,Yes,Yes,No,No,No,No,औषधि सधैं हुनुपर्छ। धेरै पटक भनिसक्यौं
+99,Ward 3,Woman,78,65,Yes,Satisfied,Strongly disagree,Neither,Agree,Yes,No,No,No,No,No,"राति बिरामी पर्दा औषधि पाइँदैन, बजारबाट किन्नुपर्छ। अरू त ठीकै छ"
+100,Ward 3,Woman,48,70,Yes,Satisfied,Disagree,Agree,Agree,No,Yes,No,No,Yes,No,
+101,Ward 1,Woman,74,15,Yes,Satisfied,Disagree,Agree,Neither,No,Yes,No,No,Yes,No,"राति बिरामी पर्दा औषधि पाइँदैन, बजारबाट किन्नुपर्छ। अरू त ठीकै छ"
+102,Ward 1,Man,59,50,No,Satisfied,Neither,Agree,Strongly agree,No,No,No,Yes,No,No,गरिब परिवारलाई राम्रोसँग बोल्नुपर्छ। महिला नर्स चाहियो। गाह्रो छ
+103,Ward 2,Woman,20,30,Yes,Neither,Neither,Disagree,Agree,No,Yes,No,No,No,No,हाम्रो टोलका राम्रोसँग बोल्नुपर्छ। डाक्टर भए हुन्थ्यो। गाह्रो छ
+104,Ward 2,Woman,64,55,Yes,Satisfied,Disagree,Strongly disagree,Neither,No,No,No,No,No,Yes,"हाम्रो टोलका बाटो बनाइदिनुपर्‍यो। बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। त्यही हो मुख्य कुरा"
+105,Ward 3,Man,25,80,No,Neither,Disagree,Strongly agree,Neither,Yes,No,Yes,No,No,No,खोलामा पुल चाहियो। त्यही हो मुख्य कुरा
+106,Ward 4,Woman,32,140,Yes,Neither,Strongly disagree,Strongly disagree,Agree,No,No,No,No,No,Yes,बूढाबूढीलाई माथिल्लो टोलमा गाडी जाने बाटो। अरू त ठीकै छ
+107,Ward 4,Man,27,155,Yes,Satisfied,Neither,Disagree,Disagree,Yes,No,Yes,No,No,No,औषधि सधैं हुनुपर्छ
+108,Ward 3,Man,53,70,No,Satisfied,Strongly disagree,Neither,Strongly agree,Yes,Yes,Yes,No,No,No,गर्भवती महिलालाई औषधि बिना जानुको के अर्थ। नगरपालिकाले सोचिदिनुपर्‍यो
+109,Ward 4,Woman,22,145,No,Dissatisfied,Disagree,Strongly disagree,Neither,Yes,No,Yes,Yes,No,No,निःशुल्क औषधि सबै पाउनुपर्‍यो। छिमेकीले पनि यही भन्छन्
+110,Ward 1,Woman,71,15,Yes,Neither,Disagree,Agree,Agree,No,No,Yes,No,No,No,केही छैन
+111,Ward 2,Woman,38,55,No,Satisfied,Disagree,Neither,Strongly agree,No,Yes,Yes,No,No,No,बूढाबूढीलाई माथिल्लो टोलमा गाडी जाने बाटो। धेरै पटक भनिसक्यौं
+112,Ward 2,Man,66,35,Yes,Neither,Strongly disagree,Neither,Disagree,Yes,No,No,No,Yes,No,जाडोमा डाक्टर भए हुन्थ्यो। औषधि बिना जानुको के अर्थ। त्यही हो मुख्य कुरा
+113,Ward 2,Woman,66,25,Yes,Neither,Strongly disagree,Disagree,Disagree,No,No,Yes,No,No,No,गर्भवती महिलालाई औषधि सधैं हुनुपर्छ। गाह्रो छ
+114,Ward 1,Man,42,65,Yes,Very satisfied,Agree,Strongly disagree,Strongly agree,No,Yes,No,No,No,No,गरिब परिवारलाई बर्खामा पनि औषधि पुगोस्
+115,Ward 3,Woman,48,60,No,Dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,Yes,Yes,No,No,No,"बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो"
+116,Ward 1,Woman,76,30,Yes,Satisfied,Strongly disagree,Neither,Neither,No,No,No,No,Yes,No,मेरो घरबाट बाटो बनाइदिनुपर्‍यो। माथिल्लो टोलमा गाडी जाने बाटो। धेरै पटक भनिसक्यौं
+117,Ward 3,Man,45,80,Yes,Neither,Disagree,Neither,Strongly agree,Yes,No,No,No,No,No,बाटो बनाइदिनुपर्‍यो। बाटो बनाइदिनुपर्‍यो। नगरपालिकाले सोचिदिनुपर्‍यो
+118,Ward 2,Man,22,30,Yes,Very satisfied,Neither,Agree,Strongly agree,No,No,Yes,No,No,No,
+119,Ward 1,Woman,70,75,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,No,Yes,No,No,Yes,No,वर्षाको बेला गरिबलाई हेप्न भएन। कर्मचारी समयमा आउनुपर्छ। गाह्रो छ
+120,Ward 2,Woman,72,30,Yes,Very satisfied,Strongly agree,Strongly agree,Strongly agree,No,Yes,No,No,No,No,बूढाबूढीलाई औषधि बिना जानुको के अर्थ। निःशुल्क औषधि सबै पाउनुपर्‍यो। नगरपालिकाले सोचिदिनुपर्‍यो
+121,Ward 3,Man,76,50,Yes,Satisfied,Agree,Strongly agree,Neither,Yes,No,No,No,No,No,गर्भवती महिलालाई बिरामीको कुरा सुनिदिनुपर्‍यो। यो वर्ष झन् गाह्रो भयो
+122,Ward 3,Woman,49,70,Yes,Satisfied,Agree,Neither,Strongly agree,Yes,No,No,Yes,No,No,माथिल्लो टोलमा गाडी जाने बाटो। छिमेकीले पनि यही भन्छन्
+123,Ward 1,Woman,77,30,No,Very dissatisfied,Strongly disagree,Disagree,Neither,No,No,No,No,No,Yes,"बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। छिमेकीले पनि यही भन्छन्"
+124,Ward 4,Woman,67,140,Yes,Neither,Disagree,Disagree,Disagree,Yes,No,No,No,Yes,No,"हाम्रो टोलका औषधि पाइँदैन, बजारबाट किन्नुपर्छ। छिमेकीले पनि यही भन्छन्"
+125,Ward 3,Man,52,50,Yes,Dissatisfied,Disagree,Neither,Agree,No,No,No,No,No,Yes,बच्चा बिरामी हुँदा बर्खामा पनि औषधि पुगोस्। त्यही हो मुख्य कुरा
+126,Ward 2,Man,51,30,No,Satisfied,Agree,Strongly agree,Agree,Yes,No,Yes,No,Yes,No,जाडोमा औषधि सधैं हुनुपर्छ। माथिल्लो टोलमा गाडी जाने बाटो। त्यही हो मुख्य कुरा
+127,Ward 2,Woman,58,60,No,Neither,Strongly disagree,Neither,Neither,No,Yes,No,Yes,No,No,राति बिरामी पर्दा डाक्टर भए हुन्थ्यो। माथिल्लो टोलमा गाडी जाने बाटो। यो वर्ष झन् गाह्रो भयो
+128,Ward 3,Woman,67,80,Yes,Satisfied,Agree,Agree,Strongly agree,No,Yes,No,Yes,No,No,"औषधि पाइँदैन, बजारबाट किन्नुपर्छ। छिमेकीले पनि यही भन्छन्"
+129,Ward 4,Woman,59,125,Yes,Dissatisfied,Strongly disagree,Neither,Neither,No,Yes,No,No,No,No,
+130,Ward 2,Man,40,55,No,Satisfied,Strongly disagree,Neither,Disagree,No,No,No,No,No,Yes,कर्मचारी समयमा आउनुपर्छ। यो वर्ष झन् गाह्रो भयो
+131,Ward 1,Woman,38,45,Yes,Dissatisfied,Strongly disagree,Disagree,Disagree,No,No,Yes,No,No,No,गरिबलाई हेप्न भएन। खोलामा पुल चाहियो। धेरै पटक भनिसक्यौं
+132,Ward 3,Woman,62,70,Yes,Satisfied,Disagree,Neither,Neither,No,No,No,No,No,Yes,
+133,Ward 1,Man,47,5,No,Neither,Disagree,Disagree,Disagree,No,Yes,No,No,No,No,हाम्रो टोलका डाक्टर भए हुन्थ्यो
+134,Ward 1,Man,55,30,Yes,Very satisfied,Strongly agree,Agree,Strongly agree,No,No,Yes,No,No,No,बच्चा बिरामी हुँदा बर्खामा पनि औषधि पुगोस्
+135,Ward 3,Man,49,95,Yes,Satisfied,Neither,Neither,Agree,Yes,No,Yes,No,No,No,रातमा पनि एक जना कर्मचारी बसोस्। बर्खामा पनि औषधि पुगोस्। गाह्रो छ
+136,Ward 2,Woman,53,50,Yes,Satisfied,Strongly disagree,Agree,Strongly agree,No,Yes,Yes,No,Yes,No,वर्षाको बेला डाक्टर भए हुन्थ्यो। खाली पद भर्नुपर्छ। त्यही हो मुख्य कुरा
+137,Ward 4,Man,67,165,No,Very dissatisfied,Strongly disagree,Strongly disagree,Disagree,Yes,Yes,No,No,Yes,No,राति बिरामी पर्दा बाटो बनाइदिनुपर्‍यो। यो वर्ष झन् गाह्रो भयो
+138,Ward 2,Man,26,50,Yes,Very dissatisfied,Strongly disagree,Neither,Neither,No,No,No,No,No,Yes,खेतीको बेला बिरामीको कुरा सुनिदिनुपर्‍यो। खाली पद भर्नुपर्छ। त्यही हो मुख्य कुरा
+139,Ward 2,Woman,32,30,No,Satisfied,Strongly agree,Strongly agree,Strongly agree,No,No,No,No,No,Yes,गर्भवती महिलालाई औषधि सधैं हुनुपर्छ
+140,Ward 3,Man,59,55,Yes,Satisfied,Disagree,Agree,Agree,No,Yes,No,No,No,No,बिरामीको कुरा सुनिदिनुपर्‍यो। अरू त ठीकै छ
+141,Ward 1,Woman,62,15,Yes,Neither,Strongly disagree,Neither,Agree,No,No,Yes,No,No,No,बच्चा बिरामी हुँदा गरिबलाई हेप्न भएन। नगरपालिकाले सोचिदिनुपर्‍यो
+142,Ward 3,Woman,25,60,Yes,Dissatisfied,Disagree,Agree,Neither,No,No,No,Yes,No,No,गरिब परिवारलाई महिला नर्स चाहियो। धेरै पटक भनिसक्यौं
+143,Ward 1,Man,55,15,Yes,Very satisfied,Neither,Agree,Strongly agree,No,No,Yes,No,No,No,गरिब परिवारलाई निःशुल्क औषधि सबै पाउनुपर्‍यो। यो वर्ष झन् गाह्रो भयो
+144,Ward 4,Woman,65,135,No,Very dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,No,Yes,Yes,No,No,औषधि सधैं हुनुपर्छ। धेरै पटक भनिसक्यौं
+145,Ward 3,Woman,47,50,Yes,Very satisfied,Agree,Strongly agree,Strongly agree,No,Yes,No,Yes,No,No,डाक्टर भए हुन्थ्यो। छिमेकीले पनि यही भन्छन्
+146,Ward 3,Woman,38,95,No,Neither,Neither,Neither,Agree,Yes,No,No,No,Yes,No,खोलामा पुल चाहियो। त्यही हो मुख्य कुरा
+147,Ward 4,Man,34,145,No,Neither,Disagree,Neither,Neither,Yes,No,Yes,No,Yes,No,"मेरो घरबाट बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ"
+148,Ward 1,Man,65,20,Yes,Very satisfied,Agree,Strongly agree,Strongly agree,No,No,No,No,No,Yes,मेरो घरबाट रातमा पनि एक जना कर्मचारी बसोस्। त्यही हो मुख्य कुरा
+149,Ward 3,Woman,24,105,No,Very satisfied,Agree,Strongly agree,Strongly agree,Yes,Yes,No,No,No,No,निःशुल्क औषधि सबै पाउनुपर्‍यो। छिमेकीले पनि यही भन्छन्
+150,Ward 3,Woman,33,95,No,Neither,Disagree,Neither,Disagree,No,Yes,No,No,No,No,खेतीको बेला औषधि सधैं हुनुपर्छ। गाह्रो छ
+151,Ward 2,Woman,61,80,No,Very dissatisfied,Strongly disagree,Disagree,Disagree,No,No,No,No,No,Yes,बूढाबूढीलाई डाक्टर भए हुन्थ्यो। त्यही हो मुख्य कुरा
+152,Ward 3,Woman,30,75,Yes,Satisfied,Agree,Agree,Strongly agree,Yes,Yes,Yes,Yes,No,No,"बच्चा बिरामी हुँदा बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। धेरै टाढा छ, हिँडेर जान सकिँदैन। छिमेकीले पनि यही भन्छन्"
+153,Ward 1,Woman,25,10,Yes,Very satisfied,Strongly disagree,Agree,Strongly agree,No,No,No,No,Yes,No,
+154,Ward 2,Woman,62,50,No,Neither,Strongly disagree,Strongly disagree,Disagree,No,No,Yes,Yes,No,No,थाहा छैन
+155,Ward 2,Man,40,35,Yes,Very satisfied,Agree,Agree,Strongly agree,No,Yes,No,No,No,No,औषधि सधैं हुनुपर्छ। महिला नर्स चाहियो। त्यही हो मुख्य कुरा
+156,Ward 3,Woman,31,65,Yes,Very satisfied,Strongly agree,Strongly agree,Strongly agree,No,Yes,No,No,No,No,कर्मचारी समयमा आउनुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो
+157,Ward 3,Man,75,45,No,Dissatisfied,Disagree,Agree,Neither,No,No,Yes,No,No,No,
+158,Ward 4,Woman,23,190,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,No,Yes,No,No,No,"वर्षाको बेला औषधि पाइँदैन, बजारबाट किन्नुपर्छ। बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। अरू त ठीकै छ"
+159,Ward 2,Woman,24,55,No,Neither,Neither,Neither,Agree,Yes,No,No,No,Yes,No,महिला नर्स चाहियो। यो वर्ष झन् गाह्रो भयो
+160,Ward 2,Woman,67,55,Yes,Satisfied,Strongly disagree,Neither,Disagree,No,No,No,No,No,Yes,खोलामा पुल चाहियो। धेरै पटक भनिसक्यौं
+161,Ward 2,Woman,77,50,No,Dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,No,No,Yes,Yes,No,ठीकै छ
+162,Ward 2,Man,65,75,Yes,Very dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,Yes,No,No,No,No,हाम्रो टोलका कर्मचारी समयमा आउनुपर्छ। त्यही हो मुख्य कुरा
+163,Ward 3,Woman,71,60,No,Dissatisfied,Neither,Agree,Agree,No,No,Yes,No,No,No,गर्भवती महिलालाई डाक्टर भए हुन्थ्यो। यो वर्ष झन् गाह्रो भयो
+164,Ward 4,Woman,67,160,Yes,Neither,Strongly disagree,Disagree,Neither,Yes,No,No,No,No,No,हाम्रो टोलका डाक्टर भए हुन्थ्यो। खोलामा पुल चाहियो। छिमेकीले पनि यही भन्छन्
+165,Ward 1,Man,56,15,Yes,Neither,Neither,Agree,Agree,No,Yes,No,No,Yes,No,रातमा पनि एक जना कर्मचारी बसोस्। औषधि बिना जानुको के अर्थ। नगरपालिकाले सोचिदिनुपर्‍यो
+166,Ward 3,Man,63,55,No,Neither,Disagree,Disagree,Strongly agree,No,No,No,No,Yes,No,"जाडोमा बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। बाटो बनाइदिनुपर्‍यो। छिमेकीले पनि यही भन्छन्"
+167,Ward 1,Man,54,10,Yes,Very satisfied,Disagree,Agree,Strongly agree,No,No,No,No,No,Yes,बच्चा बिरामी हुँदा माथिल्लो टोलमा गाडी जाने बाटो। महिला नर्स चाहियो। गाह्रो छ
+168,Ward 1,Woman,49,5,Yes,Neither,Disagree,Disagree,Neither,No,No,No,No,Yes,No,बूढाबूढीलाई कर्मचारी समयमा आउनुपर्छ। गाह्रो छ
+169,Ward 2,Woman,32,60,Yes,Dissatisfied,Strongly disagree,Neither,Neither,No,No,No,No,No,Yes,हाम्रो टोलका बिरामीको कुरा सुनिदिनुपर्‍यो। गाह्रो छ
+170,Ward 4,Woman,58,150,Yes,Very satisfied,Strongly disagree,Strongly disagree,Neither,Yes,Yes,Yes,Yes,No,No,थाहा छैन
+171,Ward 3,Man,65,65,Yes,Neither,Disagree,Neither,Neither,Yes,No,No,No,No,No,बच्चा बिरामी हुँदा औषधि बिना जानुको के अर्थ। यो वर्ष झन् गाह्रो भयो
+172,Ward 2,Man,50,30,Yes,Neither,Strongly disagree,Agree,Strongly agree,No,No,No,No,No,Yes,"बच्चा बिरामी हुँदा औषधि पाइँदैन, बजारबाट किन्नुपर्छ। यो वर्ष झन् गाह्रो भयो"
+173,Ward 4,Woman,76,165,No,Very dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,Yes,No,No,Yes,No,खेतीको बेला बर्खामा पनि औषधि पुगोस्। त्यही हो मुख्य कुरा
+174,Ward 1,Man,51,40,No,Dissatisfied,Disagree,Disagree,Agree,No,No,No,No,Yes,No,"बच्चा बिरामी हुँदा औषधि पाइँदैन, बजारबाट किन्नुपर्छ"
+175,Ward 2,Woman,75,40,Yes,Neither,Disagree,Neither,Neither,No,Yes,No,Yes,No,No,"बूढाबूढीलाई औषधि पाइँदैन, बजारबाट किन्नुपर्छ। धेरै पटक भनिसक्यौं"
+176,Ward 1,Woman,22,30,Yes,Satisfied,Disagree,Agree,Neither,Yes,Yes,No,No,No,No,
+177,Ward 1,Man,66,15,No,Very dissatisfied,Strongly disagree,Strongly disagree,Agree,Yes,No,No,No,No,No,हाम्रो टोलका निःशुल्क औषधि सबै पाउनुपर्‍यो। अरू त ठीकै छ
+178,Ward 2,Woman,31,65,Yes,Dissatisfied,Neither,Agree,Agree,No,Yes,No,No,No,No,हाम्रो टोलका बर्खामा पनि औषधि पुगोस्। नगरपालिकाले सोचिदिनुपर्‍यो
+179,Ward 4,Woman,66,155,Yes,Dissatisfied,Strongly disagree,Agree,Neither,Yes,No,No,No,No,No,माथिल्लो टोलमा गाडी जाने बाटो। अरू त ठीकै छ
+180,Ward 1,Woman,51,50,Yes,Very dissatisfied,Strongly disagree,Disagree,Disagree,No,No,No,No,No,Yes,खेतीको बेला रातमा पनि एक जना कर्मचारी बसोस्। यो वर्ष झन् गाह्रो भयो
+181,Ward 3,Woman,32,80,Yes,Very satisfied,Disagree,Agree,Strongly agree,Yes,No,No,Yes,Yes,No,जाडोमा राम्रोसँग बोल्नुपर्छ। रातमा पनि एक जना कर्मचारी बसोस्। गाह्रो छ
+182,Ward 4,Woman,78,170,Yes,Dissatisfied,Strongly disagree,Disagree,Neither,Yes,No,Yes,Yes,No,No,जाडोमा राम्रोसँग बोल्नुपर्छ। त्यही हो मुख्य कुरा
+183,Ward 1,Woman,48,40,Yes,Very dissatisfied,Strongly disagree,Strongly disagree,Neither,No,No,No,Yes,No,No,राति बिरामी पर्दा औषधि सधैं हुनुपर्छ। गाह्रो छ
+184,Ward 3,Woman,57,105,Yes,Very dissatisfied,Disagree,Strongly disagree,Neither,No,No,Yes,No,No,No,गरिब परिवारलाई बाटो बनाइदिनुपर्‍यो। यो वर्ष झन् गाह्रो भयो
+185,Ward 1,Man,55,5,Yes,Very satisfied,Agree,Strongly agree,Strongly agree,No,Yes,No,No,No,No,वर्षाको बेला महिला नर्स चाहियो। त्यही हो मुख्य कुरा
+186,Ward 2,Woman,29,25,Yes,Dissatisfied,Disagree,Neither,Agree,No,No,No,No,No,Yes,खोलामा पुल चाहियो
+187,Ward 1,Woman,35,35,Yes,Neither,Disagree,Disagree,Agree,No,No,No,No,No,Yes,थाहा छैन
+188,Ward 3,Woman,34,95,No,Very dissatisfied,Neither,Disagree,Agree,Yes,No,No,No,Yes,No,"मेरो घरबाट धेरै टाढा छ, हिँडेर जान सकिँदैन। धेरै पटक भनिसक्यौं"
+189,Ward 1,Man,30,50,Yes,Neither,Neither,Neither,Neither,No,No,Yes,Yes,No,No,जाडोमा निःशुल्क औषधि सबै पाउनुपर्‍यो। कर्मचारी समयमा आउनुपर्छ। अरू त ठीकै छ
+190,Ward 3,Woman,58,45,No,Dissatisfied,Strongly disagree,Neither,Neither,No,Yes,No,Yes,Yes,No,
+191,Ward 4,Man,57,175,No,Satisfied,Strongly disagree,Neither,Neither,No,Yes,Yes,Yes,No,No,"राति बिरामी पर्दा बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। खाली पद भर्नुपर्छ। धेरै पटक भनिसक्यौं"
+192,Ward 4,Man,72,175,No,Neither,Strongly disagree,Neither,Disagree,Yes,No,Yes,No,Yes,No,ठीकै छ
+193,Ward 3,Woman,49,55,Yes,Neither,Neither,Neither,Agree,Yes,No,No,No,No,No,औषधि बिना जानुको के अर्थ। धेरै पटक भनिसक्यौं
+194,Ward 4,Woman,46,155,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,No,Yes,No,No,No,No,रातमा पनि एक जना कर्मचारी बसोस्। अरू त ठीकै छ
+195,Ward 3,Woman,43,80,Yes,Satisfied,Disagree,Neither,Agree,Yes,Yes,No,No,No,No,बच्चा बिरामी हुँदा खोलामा पुल चाहियो। त्यही हो मुख्य कुरा
+196,Ward 3,Woman,79,60,Yes,Neither,Strongly disagree,Neither,Neither,No,No,Yes,Yes,No,No,"राति बिरामी पर्दा डाक्टर भए हुन्थ्यो। बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ"
+197,Ward 2,Woman,39,40,Yes,Dissatisfied,Disagree,Strongly disagree,Disagree,Yes,Yes,Yes,No,No,No,"गरिब परिवारलाई औषधि पाइँदैन, बजारबाट किन्नुपर्छ। माथिल्लो टोलमा गाडी जाने बाटो। यो वर्ष झन् गाह्रो भयो"
+198,Ward 4,Woman,59,155,Yes,Neither,Strongly disagree,Neither,Disagree,Yes,Yes,No,Yes,No,No,केही छैन
+199,Ward 2,Woman,19,60,Yes,Very dissatisfied,Disagree,Strongly disagree,Neither,Yes,No,No,No,Yes,No,निःशुल्क औषधि सबै पाउनुपर्‍यो। औषधि सधैं हुनुपर्छ। अरू त ठीकै छ
+200,Ward 4,Woman,27,175,No,Very dissatisfied,Strongly disagree,Disagree,Strongly disagree,Yes,Yes,Yes,No,No,No,"धेरै टाढा छ, हिँडेर जान सकिँदैन"
+201,Ward 1,Woman,33,40,No,Very dissatisfied,Disagree,Strongly disagree,Disagree,Yes,No,No,No,No,No,
+202,Ward 4,Man,50,160,Yes,Very dissatisfied,Strongly disagree,Neither,Neither,Yes,No,Yes,No,No,No,
+203,Ward 4,Woman,38,160,No,Neither,Neither,Neither,Neither,No,No,No,No,No,Yes,हाम्रो टोलका खाली पद भर्नुपर्छ। यो वर्ष झन् गाह्रो भयो
+204,Ward 4,Man,38,130,Yes,Neither,Disagree,Agree,Neither,Yes,Yes,Yes,No,Yes,No,खेतीको बेला खोलामा पुल चाहियो। माथिल्लो टोलमा गाडी जाने बाटो। त्यही हो मुख्य कुरा
+205,Ward 2,Man,29,25,Yes,Satisfied,Agree,Agree,Strongly agree,No,No,No,No,No,Yes,जाडोमा महिला नर्स चाहियो। त्यही हो मुख्य कुरा
+206,Ward 2,Woman,60,50,Yes,Dissatisfied,Strongly disagree,Strongly disagree,Neither,No,Yes,No,No,No,No,"बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। त्यही हो मुख्य कुरा"
+207,Ward 3,Man,31,75,Yes,Dissatisfied,Disagree,Neither,Neither,No,No,No,No,No,Yes,केही छैन
+208,Ward 1,Woman,54,55,Yes,Satisfied,Neither,Neither,Agree,No,Yes,No,No,No,No,
+209,Ward 2,Woman,71,45,No,Satisfied,Disagree,Disagree,Neither,No,No,No,No,No,Yes,"वर्षाको बेला खोलामा पुल चाहियो। औषधि पाइँदैन, बजारबाट किन्नुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो"
+210,Ward 2,Woman,18,25,Yes,Satisfied,Neither,Strongly agree,Agree,No,Yes,Yes,No,No,No,डाक्टर भए हुन्थ्यो। खाली पद भर्नुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो
+211,Ward 1,Man,37,40,Yes,Very satisfied,Neither,Neither,Strongly agree,No,Yes,No,No,No,No,राति बिरामी पर्दा खोलामा पुल चाहियो। छिमेकीले पनि यही भन्छन्
+212,Ward 4,Woman,37,150,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,Yes,Yes,No,No,No,"गर्भवती महिलालाई बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। यो वर्ष झन् गाह्रो भयो"
+213,Ward 4,Woman,52,145,No,Very dissatisfied,Strongly disagree,Disagree,Strongly disagree,Yes,No,No,No,No,No,
+214,Ward 1,Man,37,40,Yes,Neither,Disagree,Neither,Agree,Yes,Yes,No,No,No,No,जाडोमा निःशुल्क औषधि सबै पाउनुपर्‍यो। गाह्रो छ
+215,Ward 3,Woman,65,55,Yes,Dissatisfied,Strongly disagree,Neither,Neither,Yes,No,Yes,Yes,No,No,खेतीको बेला खोलामा पुल चाहियो। छिमेकीले पनि यही भन्छन्
+216,Ward 2,Woman,42,60,Yes,Dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,Yes,No,No,Yes,No,राति बिरामी पर्दा खोलामा पुल चाहियो। औषधि सधैं हुनुपर्छ। त्यही हो मुख्य कुरा
+217,Ward 1,Woman,74,30,Yes,Neither,Neither,Neither,Strongly agree,No,No,No,No,No,Yes,औषधि सधैं हुनुपर्छ। कर्मचारी समयमा आउनुपर्छ। त्यही हो मुख्य कुरा
+218,Ward 4,Man,18,120,Yes,Neither,Neither,Neither,Neither,Yes,Yes,No,No,No,No,वर्षाको बेला माथिल्लो टोलमा गाडी जाने बाटो
+219,Ward 2,Man,20,35,Yes,Satisfied,Disagree,Agree,Neither,No,Yes,Yes,No,Yes,No,
+220,Ward 3,Man,21,65,No,Satisfied,Strongly disagree,Neither,Neither,No,No,Yes,No,No,No,खेतीको बेला माथिल्लो टोलमा गाडी जाने बाटो। यो वर्ष झन् गाह्रो भयो
+221,Ward 4,Man,66,135,Yes,Satisfied,Strongly disagree,Agree,Agree,No,Yes,Yes,No,No,No,"बच्चा बिरामी हुँदा बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। धेरै पटक भनिसक्यौं"
+222,Ward 2,Man,46,60,No,Dissatisfied,Disagree,Agree,Neither,No,Yes,No,No,Yes,No,"धेरै टाढा छ, हिँडेर जान सकिँदैन। कर्मचारी समयमा आउनुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो"
+223,Ward 2,Man,23,25,Yes,Neither,Strongly disagree,Neither,Neither,No,No,Yes,No,No,No,गर्भवती महिलालाई बर्खामा पनि औषधि पुगोस्। त्यही हो मुख्य कुरा
+224,Ward 4,Woman,39,125,Yes,Satisfied,Neither,Neither,Agree,No,No,No,No,Yes,No,थाहा छैन
+225,Ward 1,Woman,59,15,Yes,Neither,Disagree,Neither,Neither,No,Yes,No,No,No,No,गर्भवती महिलालाई औषधि सधैं हुनुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो
+226,Ward 1,Woman,35,35,Yes,Satisfied,Neither,Agree,Agree,No,No,No,No,No,Yes,गरिब परिवारलाई खाली पद भर्नुपर्छ। अरू त ठीकै छ
+227,Ward 1,Man,22,30,Yes,Neither,Neither,Agree,Agree,No,No,No,No,No,Yes,बच्चा बिरामी हुँदा कर्मचारी समयमा आउनुपर्छ
+228,Ward 2,Man,47,65,Yes,Satisfied,Neither,Strongly agree,Strongly agree,Yes,Yes,No,No,No,No,कर्मचारी समयमा आउनुपर्छ। छिमेकीले पनि यही भन्छन्
+229,Ward 4,Woman,35,125,No,Dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,No,No,Yes,No,No,खोलामा पुल चाहियो। डाक्टर भए हुन्थ्यो। गाह्रो छ
+230,Ward 4,Man,40,165,Yes,Neither,Disagree,Disagree,Neither,No,No,No,Yes,No,No,"बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। औषधि सधैं हुनुपर्छ"
+231,Ward 1,Woman,55,15,Yes,Very satisfied,Neither,Agree,Strongly agree,No,No,Yes,No,Yes,No,बर्खामा पनि औषधि पुगोस्। अरू त ठीकै छ
+232,Ward 4,Woman,19,145,Yes,Dissatisfied,Strongly disagree,Neither,Strongly disagree,Yes,No,No,No,Yes,No,थाहा छैन
+233,Ward 1,Woman,19,30,Yes,Satisfied,Neither,Strongly agree,Agree,No,No,Yes,No,No,No,"गरिब परिवारलाई औषधि पाइँदैन, बजारबाट किन्नुपर्छ। त्यही हो मुख्य कुरा"
+234,Ward 4,Woman,74,160,Yes,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,No,No,No,No,No,गरिब परिवारलाई औषधि सधैं हुनुपर्छ। त्यही हो मुख्य कुरा
+235,Ward 3,Woman,72,45,Yes,Neither,Disagree,Disagree,Agree,No,No,No,No,No,Yes,थाहा छैन
+236,Ward 3,Woman,47,65,Yes,Neither,Neither,Agree,Agree,No,No,No,Yes,No,No,
+237,Ward 2,Man,50,60,No,Satisfied,Agree,Strongly agree,Strongly agree,No,No,Yes,No,Yes,No,"वर्षाको बेला धेरै टाढा छ, हिँडेर जान सकिँदैन। रातमा पनि एक जना कर्मचारी बसोस्। छिमेकीले पनि यही भन्छन्"
+238,Ward 3,Woman,67,80,Yes,Neither,Neither,Neither,Agree,Yes,No,No,No,No,No,
+239,Ward 2,Woman,45,45,No,Very satisfied,Strongly agree,Agree,Agree,No,Yes,Yes,No,Yes,No,गरिब परिवारलाई खाली पद भर्नुपर्छ
+240,Ward 2,Woman,29,55,Yes,Neither,Disagree,Agree,Strongly agree,No,Yes,No,No,No,No,वर्षाको बेला रातमा पनि एक जना कर्मचारी बसोस्। बर्खामा पनि औषधि पुगोस्। त्यही हो मुख्य कुरा
+241,Ward 3,Man,44,60,Yes,Satisfied,Neither,Strongly agree,Strongly agree,No,No,No,No,No,Yes,वर्षाको बेला महिला नर्स चाहियो। अरू त ठीकै छ
+242,Ward 2,Man,36,35,Yes,Dissatisfied,Strongly disagree,Neither,Neither,No,Yes,No,No,No,No,खेतीको बेला गरिबलाई हेप्न भएन। छिमेकीले पनि यही भन्छन्
+243,Ward 4,Man,44,140,Yes,Dissatisfied,Strongly disagree,Neither,Neither,Yes,No,No,No,No,No,थाहा छैन
+244,Ward 2,Man,77,40,Yes,Very satisfied,Disagree,Agree,Agree,No,Yes,Yes,No,No,No,गरिब परिवारलाई डाक्टर भए हुन्थ्यो। नगरपालिकाले सोचिदिनुपर्‍यो
+245,Ward 2,Woman,69,55,Yes,Very satisfied,Neither,Strongly agree,Strongly agree,Yes,Yes,Yes,No,No,No,खेतीको बेला औषधि सधैं हुनुपर्छ। त्यही हो मुख्य कुरा
+246,Ward 4,Woman,47,140,Yes,Very dissatisfied,Strongly disagree,Strongly disagree,Disagree,Yes,No,No,No,No,No,"वर्षाको बेला बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। गाह्रो छ"
+247,Ward 3,Woman,29,40,Yes,Very satisfied,Neither,Neither,Agree,Yes,No,Yes,No,No,No,मेरो घरबाट निःशुल्क औषधि सबै पाउनुपर्‍यो। धेरै पटक भनिसक्यौं
+248,Ward 1,Woman,41,30,Yes,Neither,Disagree,Strongly disagree,Strongly agree,No,Yes,No,No,No,No,बर्खामा पनि औषधि पुगोस्। छिमेकीले पनि यही भन्छन्
+249,Ward 2,Woman,60,60,No,Satisfied,Disagree,Neither,Neither,No,Yes,Yes,Yes,Yes,No,औषधि सधैं हुनुपर्छ। गाह्रो छ
+250,Ward 3,Man,29,85,Yes,Dissatisfied,Neither,Agree,Agree,No,Yes,No,No,No,No,महिला नर्स चाहियो
+251,Ward 4,Woman,52,150,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,Yes,No,No,No,No,"वर्षाको बेला बर्खामा पनि औषधि पुगोस्। धेरै टाढा छ, हिँडेर जान सकिँदैन। यो वर्ष झन् गाह्रो भयो"
+252,Ward 2,Woman,50,30,Yes,Neither,Neither,Disagree,Disagree,Yes,No,Yes,No,No,No,गरिब परिवारलाई निःशुल्क औषधि सबै पाउनुपर्‍यो। छिमेकीले पनि यही भन्छन्
+253,Ward 2,Woman,65,40,Yes,Satisfied,Disagree,Agree,Neither,No,Yes,Yes,No,No,No,हाम्रो टोलका महिला नर्स चाहियो। औषधि बिना जानुको के अर्थ। त्यही हो मुख्य कुरा
+254,Ward 3,Woman,34,70,No,Very dissatisfied,Strongly disagree,Disagree,Neither,No,No,No,No,No,Yes,बूढाबूढीलाई खोलामा पुल चाहियो
+255,Ward 2,Woman,35,50,No,Neither,Agree,Neither,Neither,No,No,No,No,Yes,No,बच्चा बिरामी हुँदा औषधि बिना जानुको के अर्थ। धेरै पटक भनिसक्यौं
+256,Ward 3,Man,66,60,No,Satisfied,Agree,Agree,Agree,No,No,No,No,No,Yes,
+257,Ward 3,Man,64,105,No,Dissatisfied,Neither,Disagree,Neither,No,No,Yes,No,No,No,कर्मचारी समयमा आउनुपर्छ। औषधि बिना जानुको के अर्थ। अरू त ठीकै छ
+258,Ward 3,Woman,38,50,No,Dissatisfied,Strongly disagree,Disagree,Neither,No,Yes,No,Yes,No,No,राति बिरामी पर्दा औषधि बिना जानुको के अर्थ। छिमेकीले पनि यही भन्छन्
+259,Ward 2,Man,78,45,Yes,Satisfied,Strongly agree,Neither,Strongly agree,No,No,No,No,No,Yes,महिला नर्स चाहियो
+260,Ward 2,Man,69,35,Yes,Satisfied,Strongly agree,Strongly agree,Strongly agree,Yes,Yes,No,No,No,No,"बच्चा बिरामी हुँदा औषधि बिना जानुको के अर्थ। बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। धेरै पटक भनिसक्यौं"
+261,Ward 4,Man,32,145,Yes,Very dissatisfied,Strongly disagree,Disagree,Disagree,Yes,No,Yes,No,Yes,No,मेरो घरबाट खोलामा पुल चाहियो। औषधि सधैं हुनुपर्छ। अरू त ठीकै छ
+262,Ward 4,Woman,70,165,No,Dissatisfied,Strongly disagree,Disagree,Disagree,No,No,Yes,No,No,No,"हाम्रो टोलका कर्मचारी समयमा आउनुपर्छ। औषधि पाइँदैन, बजारबाट किन्नुपर्छ। गाह्रो छ"
+263,Ward 2,Man,18,35,Yes,Very dissatisfied,Strongly disagree,Disagree,Strongly disagree,No,Yes,No,No,No,No,खेतीको बेला निःशुल्क औषधि सबै पाउनुपर्‍यो। बर्खामा पनि औषधि पुगोस्। गाह्रो छ
+264,Ward 1,Woman,72,25,Yes,Neither,Neither,Neither,Neither,No,No,Yes,Yes,No,No,हाम्रो टोलका औषधि सधैं हुनुपर्छ। गाह्रो छ
+265,Ward 1,Woman,27,45,Yes,Neither,Strongly disagree,Disagree,Neither,Yes,Yes,Yes,No,Yes,No,गर्भवती महिलालाई खाली पद भर्नुपर्छ। त्यही हो मुख्य कुरा
+266,Ward 4,Woman,35,130,No,Neither,Neither,Neither,Neither,Yes,No,No,No,Yes,No,
+267,Ward 2,Woman,71,45,Yes,Very satisfied,Agree,Agree,Strongly agree,No,Yes,No,No,No,No,वर्षाको बेला बिरामीको कुरा सुनिदिनुपर्‍यो। यो वर्ष झन् गाह्रो भयो
+268,Ward 3,Man,31,95,No,Dissatisfied,Strongly disagree,Agree,Agree,No,No,Yes,No,No,No,बूढाबूढीलाई गरिबलाई हेप्न भएन। छिमेकीले पनि यही भन्छन्
+269,Ward 2,Woman,21,25,Yes,Satisfied,Neither,Neither,Neither,No,Yes,No,No,No,No,"राति बिरामी पर्दा धेरै टाढा छ, हिँडेर जान सकिँदैन। गाह्रो छ"
+270,Ward 1,Woman,43,5,Yes,Very satisfied,Agree,Strongly agree,Agree,No,No,No,No,No,Yes,खाली पद भर्नुपर्छ। कर्मचारी समयमा आउनुपर्छ। अरू त ठीकै छ
+271,Ward 4,Woman,71,105,Yes,Dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,No,Yes,No,No,No,No,हाम्रो टोलका औषधि बिना जानुको के अर्थ। यो वर्ष झन् गाह्रो भयो
+272,Ward 2,Man,66,50,Yes,Dissatisfied,Strongly disagree,Neither,Disagree,No,Yes,No,Yes,No,No,"जाडोमा बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। नगरपालिकाले सोचिदिनुपर्‍यो"
+273,Ward 3,Man,60,65,Yes,Very satisfied,Neither,Strongly agree,Strongly agree,No,No,No,No,No,Yes,गरिबलाई हेप्न भएन। अरू त ठीकै छ
+274,Ward 1,Man,39,40,Yes,Very dissatisfied,Strongly disagree,Neither,Disagree,No,No,No,No,No,Yes,ठीकै छ
+275,Ward 1,Woman,76,35,Yes,Dissatisfied,Neither,Neither,Agree,No,Yes,No,No,No,No,"जाडोमा औषधि पाइँदैन, बजारबाट किन्नुपर्छ। यो वर्ष झन् गाह्रो भयो"
+276,Ward 1,Man,60,5,No,Very satisfied,Neither,Agree,Strongly agree,No,Yes,Yes,No,Yes,No,रातमा पनि एक जना कर्मचारी बसोस्। गाह्रो छ
+277,Ward 1,Woman,76,20,Yes,Very satisfied,Neither,Agree,Strongly agree,No,No,No,No,Yes,No,"खेतीको बेला औषधि पाइँदैन, बजारबाट किन्नुपर्छ। रातमा पनि एक जना कर्मचारी बसोस्। यो वर्ष झन् गाह्रो भयो"
+278,Ward 3,Woman,70,35,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,No,No,No,No,No,Yes,राति बिरामी पर्दा निःशुल्क औषधि सबै पाउनुपर्‍यो। छिमेकीले पनि यही भन्छन्
+279,Ward 4,Man,43,160,No,Dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,No,No,Yes,No,No,गरिब परिवारलाई खाली पद भर्नुपर्छ। छिमेकीले पनि यही भन्छन्
+280,Ward 1,Man,61,30,Yes,Dissatisfied,Strongly disagree,Disagree,Neither,No,No,No,Yes,No,No,खोलामा पुल चाहियो। छिमेकीले पनि यही भन्छन्
+281,Ward 1,Man,67,15,Yes,Dissatisfied,Strongly disagree,Neither,Neither,No,No,Yes,Yes,No,No,औषधि सधैं हुनुपर्छ। यो वर्ष झन् गाह्रो भयो
+282,Ward 3,Woman,74,75,No,Satisfied,Neither,Neither,Neither,No,No,No,No,No,Yes,गर्भवती महिलालाई रातमा पनि एक जना कर्मचारी बसोस्। त्यही हो मुख्य कुरा
+283,Ward 3,Woman,45,60,Yes,Very satisfied,Strongly agree,Neither,Strongly agree,No,No,No,No,Yes,No,मेरो घरबाट कर्मचारी समयमा आउनुपर्छ। धेरै पटक भनिसक्यौं
+284,Ward 3,Woman,61,80,Yes,Neither,Strongly disagree,Neither,Neither,No,No,No,No,No,Yes,थाहा छैन
+285,Ward 4,Woman,77,150,No,Dissatisfied,Strongly disagree,Disagree,Neither,No,No,No,No,Yes,No,गर्भवती महिलालाई औषधि बिना जानुको के अर्थ। धेरै पटक भनिसक्यौं
+286,Ward 4,Woman,73,160,No,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,No,Yes,No,Yes,Yes,No,जाडोमा डाक्टर भए हुन्थ्यो
+287,Ward 1,Man,39,5,Yes,Very satisfied,Neither,Agree,Agree,No,Yes,No,No,No,No,वर्षाको बेला औषधि बिना जानुको के अर्थ। छिमेकीले पनि यही भन्छन्
+288,Ward 1,Woman,51,5,Yes,Satisfied,Neither,Neither,Neither,No,Yes,No,No,No,No,खेतीको बेला रातमा पनि एक जना कर्मचारी बसोस्। महिला नर्स चाहियो। अरू त ठीकै छ
+289,Ward 1,Woman,25,35,No,Dissatisfied,Neither,Neither,Agree,Yes,Yes,No,No,No,No,वर्षाको बेला औषधि सधैं हुनुपर्छ। अरू त ठीकै छ
+290,Ward 1,Woman,72,5,Yes,Satisfied,Agree,Agree,Agree,No,No,No,No,No,Yes,"खेतीको बेला औषधि पाइँदैन, बजारबाट किन्नुपर्छ। गाह्रो छ"
+291,Ward 2,Woman,49,10,Yes,Very satisfied,Neither,Neither,Strongly agree,No,Yes,No,No,No,No,औषधि बिना जानुको के अर्थ। औषधि सधैं हुनुपर्छ। अरू त ठीकै छ
+292,Ward 2,Woman,66,35,No,Very dissatisfied,Strongly disagree,Strongly disagree,Disagree,No,Yes,No,Yes,Yes,No,ठीकै छ
+293,Ward 3,Woman,68,90,No,Very satisfied,Agree,Strongly agree,Strongly agree,No,No,Yes,No,No,No,"गरिब परिवारलाई औषधि सधैं हुनुपर्छ। धेरै टाढा छ, हिँडेर जान सकिँदैन। धेरै पटक भनिसक्यौं"
+294,Ward 2,Woman,54,50,No,Neither,Neither,Agree,Agree,Yes,Yes,No,Yes,No,No,केही छैन
+295,Ward 2,Man,40,45,Yes,Neither,Neither,Agree,Agree,No,Yes,No,No,No,No,महिला नर्स चाहियो। यो वर्ष झन् गाह्रो भयो
+296,Ward 2,Man,28,40,Yes,Dissatisfied,Disagree,Disagree,Agree,No,No,No,No,Yes,No,माथिल्लो टोलमा गाडी जाने बाटो। यो वर्ष झन् गाह्रो भयो
+297,Ward 3,Man,33,40,Yes,Very satisfied,Strongly agree,Strongly agree,Strongly agree,No,No,Yes,No,No,No,खोलामा पुल चाहियो। बर्खामा पनि औषधि पुगोस्। यो वर्ष झन् गाह्रो भयो
+298,Ward 1,Woman,71,35,Yes,Very dissatisfied,Neither,Neither,Agree,No,No,Yes,Yes,No,No,गरिब परिवारलाई औषधि सधैं हुनुपर्छ। यो वर्ष झन् गाह्रो भयो
+299,Ward 1,Woman,55,20,Yes,Very satisfied,Neither,Strongly agree,Strongly agree,No,Yes,No,No,No,No,राति बिरामी पर्दा रातमा पनि एक जना कर्मचारी बसोस्। यो वर्ष झन् गाह्रो भयो
+300,Ward 4,Woman,73,165,No,Dissatisfied,Strongly disagree,Disagree,Agree,Yes,No,No,No,No,No,गर्भवती महिलालाई बर्खामा पनि औषधि पुगोस्। धेरै पटक भनिसक्यौं
+301,Ward 1,Man,66,20,Yes,Neither,Disagree,Disagree,Agree,No,Yes,No,No,No,No,डाक्टर भए हुन्थ्यो
+302,Ward 2,Woman,60,65,Yes,Dissatisfied,Strongly disagree,Neither,Disagree,No,Yes,No,No,No,No,बर्खामा पनि औषधि पुगोस्। छिमेकीले पनि यही भन्छन्
+303,Ward 2,Woman,79,35,No,Very dissatisfied,Strongly disagree,Disagree,Strongly disagree,No,Yes,No,No,No,No,ठीकै छ
+304,Ward 1,Man,68,5,Yes,Neither,Agree,Strongly agree,Agree,No,Yes,No,Yes,No,No,थाहा छैन
+305,Ward 2,Man,48,75,Yes,Very satisfied,Neither,Agree,Disagree,No,No,No,No,No,Yes,
+306,Ward 1,Man,22,5,Yes,Very satisfied,Strongly agree,Strongly agree,Strongly agree,No,No,Yes,No,No,No,खेतीको बेला रातमा पनि एक जना कर्मचारी बसोस्। छिमेकीले पनि यही भन्छन्
+307,Ward 2,Man,38,35,No,Neither,Disagree,Neither,Strongly agree,No,Yes,No,No,No,No,ठीकै छ
+308,Ward 2,Man,69,55,Yes,Very satisfied,Disagree,Neither,Strongly agree,No,No,No,No,Yes,No,जाडोमा खाली पद भर्नुपर्छ। रातमा पनि एक जना कर्मचारी बसोस्। नगरपालिकाले सोचिदिनुपर्‍यो
+309,Ward 3,Woman,78,90,No,Satisfied,Agree,Agree,Strongly agree,Yes,No,No,No,No,No,"बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। धेरै पटक भनिसक्यौं"
+310,Ward 2,Woman,28,55,No,Dissatisfied,Strongly disagree,Disagree,Strongly disagree,No,Yes,No,No,No,No,रातमा पनि एक जना कर्मचारी बसोस्। गाह्रो छ
+311,Ward 3,Woman,73,60,Yes,Neither,Strongly disagree,Agree,Neither,No,Yes,Yes,Yes,No,No,बच्चा बिरामी हुँदा गरिबलाई हेप्न भएन। खोलामा पुल चाहियो। अरू त ठीकै छ
+312,Ward 4,Woman,27,130,No,Very dissatisfied,Strongly disagree,Disagree,Neither,Yes,No,No,No,No,No,
+313,Ward 2,Woman,46,60,Yes,Neither,Strongly disagree,Disagree,Agree,No,Yes,No,No,No,No,निःशुल्क औषधि सबै पाउनुपर्‍यो। यो वर्ष झन् गाह्रो भयो
+314,Ward 3,Man,47,95,No,Neither,Strongly disagree,Disagree,Neither,Yes,No,No,No,No,No,हाम्रो टोलका औषधि सधैं हुनुपर्छ। यो वर्ष झन् गाह्रो भयो
+315,Ward 2,Woman,27,40,Yes,Very satisfied,Agree,Strongly agree,Strongly agree,No,Yes,No,No,No,No,"बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। त्यही हो मुख्य कुरा"
+316,Ward 4,Man,78,180,Yes,Very dissatisfied,Strongly disagree,Strongly disagree,Strongly disagree,Yes,No,No,No,Yes,No,खेतीको बेला बाटो बनाइदिनुपर्‍यो। यो वर्ष झन् गाह्रो भयो
+317,Ward 2,Woman,25,40,Yes,Dissatisfied,Neither,Neither,Strongly disagree,Yes,Yes,Yes,No,No,No,जाडोमा औषधि सधैं हुनुपर्छ। धेरै पटक भनिसक्यौं
+318,Ward 1,Woman,51,20,Yes,Satisfied,Strongly disagree,Neither,Agree,No,Yes,No,Yes,No,No,
+319,Ward 1,Man,33,60,Yes,Neither,Disagree,Neither,Neither,No,Yes,No,No,No,No,खेतीको बेला बर्खामा पनि औषधि पुगोस्
+320,Ward 4,Man,37,165,No,Dissatisfied,Strongly disagree,Disagree,Neither,Yes,Yes,No,No,No,No,"बर्खामा बाटो बन्द हुन्छ, त्यो ठीक गर्नुपर्छ। यो वर्ष झन् गाह्रो भयो"

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+target/
+.DS_Store
+.env
+key.*
+*.log
+/data/
+/src-tauri/gen/
+__pycache__/
+*.pyc
+/docs/product.md
+/docs/research.md
