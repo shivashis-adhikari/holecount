@@ -110,3 +110,7 @@ It's Tauri and Rust, not Electron.
 - Running them: [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), Apache 2.0
 
 The interviews and the survey in the example project are made up.
+
+## Licence
+
+[Apache 2.0](LICENSE). Copyright 2026 Shivashis Adhikari.
